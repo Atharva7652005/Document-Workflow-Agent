@@ -1,0 +1,5 @@
+name: document-workflow-env
+tasks:
+  - easy
+  - medium
+  - hard
