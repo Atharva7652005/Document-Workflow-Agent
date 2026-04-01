@@ -1,0 +1,32 @@
+[
+  {
+    "document_id": 1,
+    "type": "invoice",
+    "amount": 5000,
+    "vendor": "ABC Pvt Ltd",
+    "po_number": null,
+    "signature": true,
+    "tax_valid": true,
+    "difficulty": "easy"
+  },
+  {
+    "document_id": 2,
+    "type": "invoice",
+    "amount": 12000,
+    "vendor": "XYZ Ltd",
+    "po_number": "PO123",
+    "signature": false,
+    "tax_valid": false,
+    "difficulty": "medium"
+  },
+  {
+    "document_id": 3,
+    "type": "invoice",
+    "amount": 20000,
+    "vendor": "LMN Corp",
+    "po_number": null,
+    "signature": false,
+    "tax_valid": false,
+    "difficulty": "hard"
+  }
+]
